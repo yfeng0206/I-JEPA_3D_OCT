@@ -2,8 +2,6 @@
 
 The repaired RANDOM ancestor covers epochs 1–25. RANDOM, CENTROID and COVER share its epoch-25 checkpoint and continue for epochs 26–50. CENTROID is the `anatomical_prior` policy called ORACLE in older artifacts.
 
-**[Download the complete epoch-50 bundle](https://github.com/yfeng0206/I-JEPA_3D_OCT/releases/tag/repaired-jepa-epoch50)** for the offline figure gallery, microbatch records, sampled health data, matched Validation predictions, and file hashes.
-
 | Checkpoint | Training loss | Validation loss | Fixed-bank teacher rank | Validation ROC-AUC |
 | --- | ---: | ---: | ---: | ---: |
 | Shared 25 | 0.1180 | 0.1208 | 32.73 | 85.9012% |
@@ -37,6 +35,8 @@ Pretraining loss is Smooth L1 on the sampled masks and each checkpoint’s EMA t
 ## Data and verification
 
 - [Pretraining epoch data](data/pretraining_epochs.csv) and [teacher and mask health by epoch](data/training_health_epochs.csv).
+- [Sampled teacher and mask measurements](data/training_health_samples.csv) underpin the per-epoch medians and quartiles.
 - [Checkpoint summary](data/checkpoint_summary.csv) and [linear probe fitting histories](data/probes).
+- Validation predictions are available for [Shared 25](data/probes/shared_encoder25_validation_predictions.csv), [RANDOM 50](data/probes/random_encoder50_validation_predictions.csv), [CENTROID 50](data/probes/centroid_encoder50_validation_predictions.csv), and [COVER 50](data/probes/cover_encoder50_validation_predictions.csv). All four CSVs share one shuffled row order so readers can reproduce paired comparisons.
 - [Metric definitions](data/metric_definitions.json), [source hashes](provenance/source_files.json), and [verification of the matched AUCs](provenance/package_verification.json).
 - Regenerate the figures with `python render_figures.py` from this directory. The script uses NumPy and Matplotlib.

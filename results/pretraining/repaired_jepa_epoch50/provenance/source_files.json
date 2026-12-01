@@ -1,0 +1,187 @@
+[
+  {
+    "path": "baseline/repaired_s0/jepa_repaired_s0-log.csv",
+    "sha256": "e5f6253167e1b526739c641b77f79233c229157d7e58e8e22702311c18844027",
+    "purpose": "shared_01_01 microbatch training values"
+  },
+  {
+    "path": "baseline/repaired_s0.log",
+    "sha256": "eb06f534540abe99e4357c274fddd21a3e00b3d19a7f0fd6e061505e5dca7dfb",
+    "purpose": "shared_01_01 epoch loss and diagnostics"
+  },
+  {
+    "path": "baseline/repaired_s0/health.jsonl",
+    "sha256": "40ae66ae9864e6fd87862c8f7c4ec82f288f397b5810ba0e936f51baf563dff6",
+    "purpose": "shared_01_01 sampled training health"
+  },
+  {
+    "path": "campaign/repaired_s0/jepa_repaired_s0-log.csv",
+    "sha256": "7bdaed10226e7f997354e149782056d28e8d9836ce5379abc2908cbd468165c1",
+    "purpose": "shared_02_05 microbatch training values"
+  },
+  {
+    "path": "campaign/repaired_stop005.log",
+    "sha256": "8fce3ee317600c156b892954064621a309f59c216631a9cd18d7237fe9a5a378",
+    "purpose": "shared_02_05 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/repaired_s0/health.jsonl",
+    "sha256": "ef104852c1a56d9ae3435673ea01442feada05ec0c80c70059a47c4699aaf64d",
+    "purpose": "shared_02_05 sampled training health"
+  },
+  {
+    "path": "campaign/repaired_s0/jepa_repaired_s0-log.csv",
+    "sha256": "7bdaed10226e7f997354e149782056d28e8d9836ce5379abc2908cbd468165c1",
+    "purpose": "shared_06_25 microbatch training values"
+  },
+  {
+    "path": "campaign/repaired_stop025.log",
+    "sha256": "1900c7933da56adb6a7513a548159d353b74e74339a97a065531ff588a64a81a",
+    "purpose": "shared_06_25 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/repaired_s0/health.jsonl",
+    "sha256": "ef104852c1a56d9ae3435673ea01442feada05ec0c80c70059a47c4699aaf64d",
+    "purpose": "shared_06_25 sampled training health"
+  },
+  {
+    "path": "campaign/branches/random/jepa_random_s0-log.csv",
+    "sha256": "27bd6e54afa211ef1b86ecc5c5db5edd13824b222bc24c7f5431a5d30a14a11f",
+    "purpose": "random_26_50 microbatch training values"
+  },
+  {
+    "path": "campaign/validation_continuation_v4/random/training/stdout.log",
+    "sha256": "47ade3d825a53bac68fc0a43e5edda6b9cad855cfb79604a75604587eb87d1b4",
+    "purpose": "random_26_50 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/branches/random/health.jsonl",
+    "sha256": "f0e8d1fa86f8e016261122ea416f0158822b4c3e2683a8d8dcbe88fa1dcd015e",
+    "purpose": "random_26_50 sampled training health"
+  },
+  {
+    "path": "campaign/centroid_recovery039/original_completed039-log.csv",
+    "sha256": "72c2fed475963f698987f4bf0112e6714a7a774cc26a81e4877a5663f159f94a",
+    "purpose": "centroid_26_39 microbatch training values"
+  },
+  {
+    "path": "campaign/validation_continuation_v2/centroid/training/stdout.log",
+    "sha256": "091ed7b1e6515022063164d688c1b37a5917626b0e927b012859594b020cfb4a",
+    "purpose": "centroid_26_39 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/centroid_recovery039/original_health.jsonl",
+    "sha256": "8ad012f4bb2218b208aeba2e8c30a68a7f2d62153b5c811b9d53db2079cccbe4",
+    "purpose": "centroid_26_39 sampled training health"
+  },
+  {
+    "path": "campaign/failure_centroid042_20261114/completed040_041-log.csv",
+    "sha256": "ad12e745bc7f38f845b3ff9aeca69c6574aac4cf09861429a5782ea41ad8063e",
+    "purpose": "centroid_40_41 microbatch training values"
+  },
+  {
+    "path": "campaign/centroid_recovery039/training.log",
+    "sha256": "e377902ee86cc14b882ee7ef824038c9b9a86ee74f60ecc386eda7545130710d",
+    "purpose": "centroid_40_41 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/failure_centroid042_20261114/failed_health.jsonl",
+    "sha256": "4b1a3b06fef6df0acb5082f9a0d4020c41659f67297bce5aed1a77cdd8fdb8a6",
+    "purpose": "centroid_40_41 sampled training health"
+  },
+  {
+    "path": "campaign/centroid_recovery041/centroid/jepa_centroid_s0-log.csv",
+    "sha256": "6435f0557e5344c9019c0b8f52d2cb3f7d5481329d9c07f5d7e3c232f848f32c",
+    "purpose": "centroid_42_50 microbatch training values"
+  },
+  {
+    "path": "campaign/centroid_recovery041/training.log",
+    "sha256": "ce512333a2f0020305af63975009bcbe4966b12de0afb04338bb43b838ec8bbf",
+    "purpose": "centroid_42_50 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/centroid_recovery041/centroid/health.jsonl",
+    "sha256": "b290a56ba3cb45e6ebbefe7c1b85b07e6eaedfc513be263db32391ae43b0f91d",
+    "purpose": "centroid_42_50 sampled training health"
+  },
+  {
+    "path": "campaign/branches/cover/jepa_cover_s0-log.csv",
+    "sha256": "5656c61240d9eb8e14b5c17a55f8f65a7ae3f8ed75538b6dfefe02dad181f125",
+    "purpose": "cover_26_46 microbatch training values"
+  },
+  {
+    "path": "campaign/branches/cover_training.log",
+    "sha256": "b2e73d48e9676838a9760a735eea07912888ad78aeb3ddcad37e52b6133fb864",
+    "purpose": "cover_26_46 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/branches/cover/health.jsonl",
+    "sha256": "9b54d957330668179e5508dc597baf2b144d7c677dfbd17202f189e4146ebe95",
+    "purpose": "cover_26_46 sampled training health"
+  },
+  {
+    "path": "campaign/cover_recovery046/cover/jepa_cover_s0-log.csv",
+    "sha256": "744df0585cdcec63895a383ba08923839dafa65cdf797dae810fb7f660473127",
+    "purpose": "cover_47_50 microbatch training values"
+  },
+  {
+    "path": "campaign/cover_recovery046/training.log",
+    "sha256": "e485405c4c594ef3f38e05bfefee62f7e922065c522d0181953b527b0f9407be",
+    "purpose": "cover_47_50 epoch loss and diagnostics"
+  },
+  {
+    "path": "campaign/cover_recovery046/cover/health.jsonl",
+    "sha256": "cf725320593ac5df9d8a72bd4093495c34819d0d13e567c113ed9e2b88d03152",
+    "purpose": "cover_47_50 sampled training health"
+  },
+  {
+    "path": "campaign/comparison050.json",
+    "sha256": "f29a9b76fb93f2fa4b17e17f21c7f85926bec6d4e80ae7c9636f093d9121d1a2",
+    "purpose": "Epoch50 accepted comparison"
+  },
+  {
+    "path": "campaign/supplemental_validation/repaired25/verified.json",
+    "sha256": "72980729c2c50f62de03b4de4a9d0bfd41d26b7c79b17a6384b9caa085459e86",
+    "purpose": "Shared25 completed Validation AUC verification"
+  },
+  {
+    "path": "probe_storage/supplemental_validation/repaired25/results.json",
+    "sha256": "baa7f4f481d74334afdf42802f5417c8744d9db26f410abaa2d6d65c6fa562e8",
+    "purpose": "shared25 Validation result"
+  },
+  {
+    "path": "probe_storage/supplemental_validation/repaired25/patchmean_slicemean/seed42/train_log.csv",
+    "sha256": "e1e2e2ab63c275f15f45785e50f6579ef026148c31eef408ed1b54329ecc0aa1",
+    "purpose": "Linear probe fitting history"
+  },
+  {
+    "path": "campaign/validation_continuation_v2/cover/probe_artifacts/results.json",
+    "sha256": "8fb6ab50bbdf1c68c5cb6ba6a38ef74f735faef4b3797f5bbc7b9f09be51a33d",
+    "purpose": "cover50 Validation result"
+  },
+  {
+    "path": "campaign/validation_continuation_v2/cover/probe_artifacts/patchmean_slicemean/seed42/train_log.csv",
+    "sha256": "1819c6fd08bbbbbfe2be251d33ac6d72308110f4884a4e8d15a0d71cbfb33c14",
+    "purpose": "Linear probe fitting history"
+  },
+  {
+    "path": "campaign/validation_continuation_v4/centroid/probe_artifacts/results.json",
+    "sha256": "a9cc47261ecacd4a2945c5a07cae5cc0353645094d0fdd1e6bc5ea089daa2923",
+    "purpose": "centroid50 Validation result"
+  },
+  {
+    "path": "campaign/validation_continuation_v4/centroid/probe_artifacts/patchmean_slicemean/seed42/train_log.csv",
+    "sha256": "05fe83c3bc79a817b75eb75ea264dbe5917f11e500ff9dcf1d9d84ddda911125",
+    "purpose": "Linear probe fitting history"
+  },
+  {
+    "path": "campaign/validation_continuation_v4/random/probe_artifacts/results.json",
+    "sha256": "7f5ad3e11c1ddf5efbb9859ada1b27acc7d4038748eb42d1949d862834ec62e1",
+    "purpose": "random50 Validation result"
+  },
+  {
+    "path": "campaign/validation_continuation_v4/random/probe_artifacts/patchmean_slicemean/seed42/train_log.csv",
+    "sha256": "12058a7b72dc888e0142ea5219f051fd88632a1d8802cb03df725c23ffcb6858",
+    "purpose": "Linear probe fitting history"
+  }
+]

@@ -12,9 +12,7 @@ with the baseline audit in `VERSION_BOARD.md`.
 The reviewed engineering/workshop release is documented in
 `autopilot\investigations\delivered_task\RESULTS.md` and was merged into `main`
 in [PR #4](https://github.com/yfeng0206/I-JEPA_3D_OCT/pull/4). Its corrected COVER
-configurations have no trained-model AUC in that release. The separate local
-`full_blocks_v2` campaign is not imported by this repository cleanup; its results
-must not be attributed to the earlier release. The final source ZIP and editable Word
+configurations have no trained-model AUC in that release. The final source ZIP and editable Word
 copy are version-matched, rather than inferred current from a timestamp.
 
 The current paper compares **frozen MeanPool probes** after different masking
@@ -30,6 +28,10 @@ anatomy-shaped or coverage-based implementations do not consistently improve it,
 but target area, retained context, guide provenance and collation differ.
 Historical COVER masks have a documented post-placement truncation defect.
 Corrected-code diagnostics must not be reported as corrected-model AUC results.
+
+## Repaired epoch-50 Validation results
+
+The [repaired epoch-50 results](results/pretraining/repaired_jepa_epoch50/) include pretraining loss and teacher diversity curves, frozen Validation ROC-AUC, and the underlying data for the shared epoch-25 checkpoint and the RANDOM, CENTROID and COVER epoch-50 checkpoints. These results come from the `full_blocks_v2` campaign.
 
 ## Historical fine-tuning and frozen-probe results
 

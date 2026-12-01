@@ -1,0 +1,2 @@
+# Preserve Matplotlib’s generated SVG content and line endings.
+*.svg -text -whitespace

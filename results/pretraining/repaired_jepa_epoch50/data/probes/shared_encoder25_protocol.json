@@ -1,0 +1,13 @@
+{
+  "mode": "patch",
+  "head_type": "linear",
+  "head_seeds": [
+    42
+  ],
+  "num_slices": 100,
+  "primary_variant": "patchmean_slicemean",
+  "best_epoch": 50,
+  "best_val_auc": 0.8590117616926592,
+  "validation_only": true,
+  "test_split_accessed": false
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "repaired_jepa_through50_package_v1",
+  "minimum_epoch": 1,
+  "maximum_epoch": 50,
+  "methods": [
+    "shared",
+    "random",
+    "centroid",
+    "cover"
+  ],
+  "shared_ancestor": {
+    "first_epoch": 1,
+    "last_epoch": 25
+  },
+  "branch_intervals": {
+    "first_epoch": 26,
+    "last_epoch": 50
+  },
+  "checkpoint_epochs": [
+    25,
+    50
+  ],
+  "test_split_accessed": false,
+  "completed_pretraining_epoch_rows": 100,
+  "sampled_health_epoch_rows": 100,
+  "training_microbatches_per_epoch": 18750,
+  "training_batch_size": 32,
+  "accumulation_steps": 16,
+  "training_effective_batch_size": 512,
+  "original_optimization_horizon": 100,
+  "evaluation": {
+    "encoder": "frozen target EMA",
+    "feature_precision": "FP32",
+    "pooling": "patch mean then slice mean",
+    "head": "linear",
+    "seed": 42,
+    "head_epoch_budget": 50
+  },
+  "extraction": "Completed source intervals only; each recovery uses its saved start epoch.",
+  "all_source_checkpoints_and_archive_preserved": true
+}

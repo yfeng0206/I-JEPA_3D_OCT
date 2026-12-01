@@ -1,0 +1,61 @@
+[
+  {
+    "method": "shared",
+    "epoch": 25,
+    "validation_auc": 0.8590117616926592,
+    "fixed_bank_loss": 0.1496312850051456,
+    "teacher_effective_rank": 32.72696164889166,
+    "permutation_loss_delta": 0.257524076435301,
+    "gain_over_position_template": 0.1278957227865855,
+    "checkpoint_sha256": "cc23b7c0b7785ebf71a0b728145566ea4e03bc6b88af2b7830894a6fe60cae82",
+    "final_train_loss": 0.118,
+    "final_validation_loss": 0.1208,
+    "selected_head_epoch": 50,
+    "validation_auc_percent": 85.90117616926592
+  },
+  {
+    "method": "cover",
+    "epoch": 50,
+    "validation_auc": 0.8528087594395688,
+    "selected_head_epoch": 41,
+    "fixed_bank_loss": 0.16345896323521933,
+    "teacher_effective_rank": 25.029696631317076,
+    "permutation_loss_delta": 0.24056114090813532,
+    "gain_over_position_template": 0.10403673516379461,
+    "checkpoint_sha256": "796e4c48f742f5f873f8b3f6df0538aacdd637bf1439717c0617deee4e89685f",
+    "accepted_fork_amp_skips": 11,
+    "final_train_loss": 0.1077,
+    "final_validation_loss": 0.1172,
+    "validation_auc_percent": 85.28087594395689
+  },
+  {
+    "method": "centroid",
+    "epoch": 50,
+    "validation_auc": 0.8654188627295611,
+    "selected_head_epoch": 42,
+    "fixed_bank_loss": 0.16154806150330436,
+    "teacher_effective_rank": 34.27364129759258,
+    "permutation_loss_delta": 0.25790145993232727,
+    "gain_over_position_template": 0.12540331482887268,
+    "checkpoint_sha256": "b3c4bbb4b434cd107c3aa28db04f15a282c3bb1201bd0ecc2654a1c212210d90",
+    "accepted_fork_amp_skips": 13,
+    "final_train_loss": 0.1251,
+    "final_validation_loss": 0.1358,
+    "validation_auc_percent": 86.54188627295612
+  },
+  {
+    "method": "random",
+    "epoch": 50,
+    "validation_auc": 0.8613769064227086,
+    "selected_head_epoch": 41,
+    "fixed_bank_loss": 0.17105717460314432,
+    "teacher_effective_rank": 33.281803753321846,
+    "permutation_loss_delta": 0.26823747489187455,
+    "gain_over_position_template": 0.12553670340114173,
+    "checkpoint_sha256": "302505bbc46843b6598aa916b22ca2d0ff04179b028e57736bfbf22f04e1f1c9",
+    "accepted_fork_amp_skips": 13,
+    "final_train_loss": 0.133,
+    "final_validation_loss": 0.14,
+    "validation_auc_percent": 86.13769064227085
+  }
+]
